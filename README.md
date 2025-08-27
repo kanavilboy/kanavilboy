@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Jewel J  
 
-<!--
-**kanavilboy/kanavilboy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm a passionate **developer & learner** who loves building web applications and solving real-world problems with technology.  
+🌱 Currently exploring **Full-Stack Development** with **PHP, MySQL, and modern web tools**.  
+🚀 Working on my **Smart City Integrated Portal Project**, connecting healthcare, education, e-commerce, and utility services into a single digital hub.  
+🎯 My goal is to create impactful projects that improve people's daily lives and sharpen my development skills.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack
+- **Languages:** PHP, JavaScript, Python, SQL  
+- **Frontend:** HTML, CSS, Tailwind  
+- **Backend:** PHP, MySQL  
+- **Tools:** Git, GitHub, VS Code, XAMPP  
+
+---
+
+### 📫 Connect with Me
+- 🌍 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yourusername)  
+- 📧 Email: jewelkaanavil@gmail.com  
+- 🖥️ Portfolio: [Portfolio Link]  
+
+---
+⭐️ *I love collaborating on exciting projects and learning from the community!*
