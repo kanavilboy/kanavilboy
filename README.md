@@ -18,7 +18,7 @@
 ### 📫 Connect with Me
 - 🌍 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yourusername)  
 - 📧 Email: jewelkaanavil@gmail.com  
-- 🖥️ Portfolio: [Portfolio Link]  
+- 🖥️ Portfolio: kanavilboy.vercel.app  
 
 ---
 ⭐️ *I love collaborating on exciting projects and learning from the community!*
